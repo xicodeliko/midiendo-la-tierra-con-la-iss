@@ -102,6 +102,7 @@ sistema eléctrico de la ISS.
 | `medir_tierra.py` | Mide el radio y la circunferencia de la Tierra |
 | `instalar_servidor.sh` | Instala el grabador como servicio 24/7 en Ubuntu |
 | `datos/*.csv.gz` | Las 24 h grabadas (comprimidas; se leen sin descomprimir) |
+| `datos_completos/*.csv.gz` | Grabaciones posteriores, por día (ver su README; el análisis no las usa por defecto) |
 
 ### Columnas de los datos
 
